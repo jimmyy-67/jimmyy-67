@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="Jimmy, underwater scene with a clownfish" width="100%"/>
+<img src="assets/banner.webp" alt="Dotted axolotl illustration" width="100%"/>
 
 </div>
 
@@ -10,9 +10,9 @@ I'm Jimmy, an indie game developer from Bogotá, Colombia. I make games in Unity
 
 Refished is a free 3D fish life sim and my main project. I build it solo. You start as a small fish, then grow, hunt and try to survive in Survival, Hardcore and Deathmatch. Updates still come out, though how often depends on how big each one is.
 
-The Discord has 600+ members.
+The Discord has 800+ members.
 
-[Play on itch.io](https://j1mmyy.itch.io/refished) · [Join the Discord](https://discord.gg/MBr2QaUfBg)
+[Play on itch.io](https://j1mmyy.itch.io/refished) · [Join the Discord](https://discord.gg/UnCaSGGg7g)
 
 ## Subnautica mods
 
@@ -33,4 +33,4 @@ Both mods are written in C#.
 
 ## Links
 
-[Portfolio](https://jimmyy-67.github.io/) · [itch.io](https://j1mmyy.itch.io/) · [Nexus Mods](https://www.nexusmods.com/profile/qopp/mods) · [Discord](https://discord.gg/MBr2QaUfBg) · [deeoqe@gmail.com](mailto:deeoqe@gmail.com)
+[Portfolio](https://jimmyy-67.github.io/) · [itch.io](https://j1mmyy.itch.io/) · [Nexus Mods](https://www.nexusmods.com/profile/qopp/mods) · [Discord](https://discord.gg/UnCaSGGg7g) · [deeoqe@gmail.com](mailto:deeoqe@gmail.com)
